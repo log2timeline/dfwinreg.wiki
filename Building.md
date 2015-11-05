@@ -70,7 +70,7 @@ python setup.py sdist
 
 This will create a tar.gz file in the dist sub directory, e.g.
 ```
-dist/dfwinreg-20151005.tar.gz
+dist/dfwinreg-20151105.tar.gz
 ```
 
 ## Building a MSI package
@@ -81,7 +81,7 @@ python setup.py bdist_msi
 
 This will create a msi file in the dist sub directory, e.g.
 ```
-dist\dfwinreg-20151005.1.win32-py2.7.msi
+dist\dfwinreg-20151105.1.win32-py2.7.msi
 ```
 
 ## Building a RPM package
@@ -92,12 +92,12 @@ python setup.py bdist_rpm
 
 This will create a rpm file in the dist sub directory, e.g.
 ```
-dist/dfwinreg-20151005-1.noarch.rpm
+dist/dfwinreg-20151105-1.noarch.rpm
 ```
 
 To install run:
 ```
-sudo rpm -ivh dist/dfwinreg-20151005-1.noarch.rpm
+sudo rpm -ivh dist/dfwinreg-20151105-1.noarch.rpm
 ```
 
 # Using Debian package tools (DEB)
@@ -113,12 +113,12 @@ cd ..
 
 This will create a deb file in the current directory, e.g.
 ```
-python-dfwinreg_20151005-1_all.deb
+python-dfwinreg_20151105-1_all.deb
 ```
 
 To install run:
 ```
-sudo dpkg -i python-dfwinreg_20151005-1_all.deb
+sudo dpkg -i python-dfwinreg_20151105-1_all.deb
 ```
 
 # Using Mac OS X package tools (PKG)
