@@ -9,7 +9,7 @@ Or directly packaged with different package managers:
 # Dependencies
 dfWinReg depends on various other projects to provide format support. These currently are:
 
-* Python 2.7.
+* Python 2.7
 * [six](https://pypi.python.org/pypi/six/)
 * [construct](http://construct.readthedocs.org/en/latest/)
 * [libregf](https://github.com/libyal/libregf)
