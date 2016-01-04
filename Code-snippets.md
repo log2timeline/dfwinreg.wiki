@@ -3,7 +3,7 @@ from dfwinreg import registry
 from winreg_kb import collector
 
 filename = 'NTUSER.DAT'
-Key_path = 'HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion'
+key_path = 'HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion'
 
 collector_object = collector.WindowsVolumeCollector()
 collector_object.GetWindowsVolumePathSpec(filename)
