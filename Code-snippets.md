@@ -11,5 +11,5 @@ collector_object.GetWindowsVolumePathSpec(filename)
 registry_file_reader = collector.CollectorRegistryFileReader(collector_object)
 win_registry = registry.WinRegistry(registry_file_reader=registry_file_reader)
 
-registry_key = self._registry.GetKeyByPath(key_path)
+registry_key = win_registry.GetKeyByPath(key_path)
 ```
