@@ -13,3 +13,9 @@ win_registry = registry.WinRegistry(registry_file_reader=registry_file_reader)
 
 registry_key = win_registry.GetKeyByPath(key_path)
 ```
+
+Iterating the subkeys:
+```
+for subkey in registry_key.GetSubkeys():
+    print subkey.name
+```
