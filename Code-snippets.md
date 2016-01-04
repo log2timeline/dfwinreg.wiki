@@ -1,3 +1,4 @@
+Open a specific Windows Registry key from a specific Windows Registry file:
 ```
 from dfwinreg import registry
 from winreg_kb import collector
