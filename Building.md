@@ -1,6 +1,6 @@
 # Introduction
 
-The dfWinReg source code build using [Python distutils](http://docs.python.org/distutils/), which support building a MSI and RPM.
+The dfWinReg source code can be build using [Python distutils](http://docs.python.org/distutils/), which support building a MSI and RPM.
 
 Or directly packaged with different package managers:
 
