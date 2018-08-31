@@ -16,7 +16,7 @@ For more information see:
 
 [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | --- | --- 
-[![Build Status](https://travis-ci.org/log2timeline/dfwinreg.svg)](https://travis-ci.org/log2timeline/dfwinreg) | [![Build status](https://ci.appveyor.com/api/projects/status/v7y23kxiytp1vhvb?svg=true)](https://ci.appveyor.com/project/joachimmetz/dfwinreg) | [![codecov](https://codecov.io/gh/log2timeline/dfwinreg/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/dfwinreg) | [![PyPI version](https://badge.fury.io/py/dfwinreg.svg)](https://badge.fury.io/py/dfwinreg)
+[![Build Status](https://travis-ci.org/log2timeline/dfwinreg.svg)](https://travis-ci.org/log2timeline/dfwinreg) | [![Build status](https://ci.appveyor.com/api/projects/status/70189syhb27o39a1/branch/master?svg=true)](https://ci.appveyor.com/project/Log2timeline/dfwinreg/branch/master) | [![codecov](https://codecov.io/gh/log2timeline/dfwinreg/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/dfwinreg) | [![PyPI version](https://badge.fury.io/py/dfwinreg.svg)](https://badge.fury.io/py/dfwinreg)
 
 ### Supported Formats
 
