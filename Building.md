@@ -11,10 +11,9 @@ Or directly packaged with different package managers:
 
 dfWinReg depends on various other projects to provide format support. These currently are:
 
-* Python 2.7
-* [six](https://pypi.python.org/pypi/six/)
-* [construct](http://construct.readthedocs.org/en/latest/)
+* Python 2.7 or 3.4 (or later)
 * [dfdatetime](https://github.com/log2timeline/dfdatetime)
+* [dtfabric](https://github.com/libyal/dtfabric)
 * [libregf](https://github.com/libyal/libregf)
 
 The check dependencies utility scripts provides an easy means to check if all dependencies are available.
@@ -24,25 +23,21 @@ python utils/check_dependencies.py
 
 ```
 Checking availability and versions of dfWinReg dependencies.
-[OK]		construct version: 2.5.2
-[OK]		dfdatetime version: 20160311
-[OK]		six version: 1.9.0
-[INFO]		libregf (pyregf) version: 20160106 installed, version: 20160107 available.
+[OK]		dfdatetime version: 20190116
+[OK]		dtfabric version: 20190120
+[OK]		pyregf version: 20190303
+[OK]		yaml version: 5.1
 ```
 
 Check if the [l2tbinaries](https://github.com/log2timeline/l2tbinaries) project already provide a pre-built version of the dependency. If not try your luck with the build instructions mentioned in the following sections.
 
-## six
-
-See [plaso's build instructions](https://github.com/log2timeline/plaso/wiki) on how to build and install six.
-
-## construct
-
-See [plaso's build instructions](https://github.com/log2timeline/plaso/wiki) on how to build and install construct.
-
 ## dfdatetime
 
 See [dfdatetime: Building](https://github.com/log2timeline/dfdatetime/wiki/Building)
+
+## dtfabric
+
+See [dtfabric: Building](https://github.com/libyal/dtfabric/wiki/Building)
 
 ## libregf
 
