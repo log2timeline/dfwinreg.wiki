@@ -6,7 +6,6 @@ For more information see:
 
 * [Documentation](https://dfwinreg.readthedocs.io/en/latest)
 * [Downloads](https://github.com/log2timeline/dfwinreg/releases)
-* [Roadmap](https://github.com/log2timeline/dfwinreg/wiki/Roadmap)
 
 ### Project status
 
