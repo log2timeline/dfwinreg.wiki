@@ -10,6 +10,7 @@ For more information see:
 
 * [How to build from source](https://github.com/log2timeline/dfwinreg/wiki/Building)
 * [Downloads](https://github.com/log2timeline/dfwinreg/releases)
+* [Documentation](https://dfwinreg.readthedocs.io/en/latest)
 * [Roadmap](https://github.com/log2timeline/dfwinreg/wiki/Roadmap)
 
 ### Project status
