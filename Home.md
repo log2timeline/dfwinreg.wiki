@@ -9,6 +9,6 @@ For more information see:
 
 ### Project status
 
-Status | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [Read the Docs](https://readthedocs.org/) | [PyPI](https://pypi.python.org/pypi)
---- | --- | --- | --- | ---
-![test_tox](https://github.com/log2timeline/dfwinreg/workflows/test_tox/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/70189syhb27o39a1/branch/master?svg=true)](https://ci.appveyor.com/project/Log2timeline/dfwinreg/branch/master) | [![codecov](https://codecov.io/gh/log2timeline/dfwinreg/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/dfwinreg) | [![Documentation Status](https://readthedocs.org/projects/dfwinreg/badge/?version=latest)](https://dfwinreg.readthedocs.io/en/latest/?badge=latest) | [![PyPI version](https://badge.fury.io/py/dfwinreg.svg)](https://badge.fury.io/py/dfwinreg)
+Status | [Codecov](https://codecov.io/) | [Read the Docs](https://readthedocs.org/) | [PyPI](https://pypi.python.org/pypi)
+--- | --- | --- | ---
+![test_tox](https://github.com/log2timeline/dfwinreg/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/log2timeline/dfwinreg/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/dfwinreg) | [![Documentation Status](https://readthedocs.org/projects/dfwinreg/badge/?version=latest)](https://dfwinreg.readthedocs.io/en/latest/?badge=latest) | [![PyPI version](https://badge.fury.io/py/dfwinreg.svg)](https://badge.fury.io/py/dfwinreg)
